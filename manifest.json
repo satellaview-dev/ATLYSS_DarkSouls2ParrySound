@@ -1,0 +1,9 @@
+{
+  "name": "DarkSouls2ParrySound",
+  "description": "And then it clicked. (Replaces the parry and block sound with the parry sound from Dark Souls 2)",
+  "version_number": "1.0.0",
+  "dependencies": [
+    "Marioalexsan-ModAudio-4.1.1"
+  ],
+  "website_url": ""
+}

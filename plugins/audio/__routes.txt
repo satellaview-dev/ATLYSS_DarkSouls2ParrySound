@@ -1,0 +1,1 @@
+_blockHit = ds2_parrysound
